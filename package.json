@@ -11,7 +11,7 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@animateicons/react": "^0.4.3",
+    "@animateicons/react": "^0.13.1",
     "@tailwindcss/vite": "^4.3.3",
     "framer-motion": "^12.43.0",
     "react": "^19.3.0",
